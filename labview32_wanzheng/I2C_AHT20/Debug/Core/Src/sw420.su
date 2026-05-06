@@ -1,0 +1,2 @@
+../Core/Src/sw420.c:3:6:SW420_Init	8	static
+../Core/Src/sw420.c:10:9:SW420_IsVibrating	8	static

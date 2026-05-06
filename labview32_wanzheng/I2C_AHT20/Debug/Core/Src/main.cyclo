@@ -1,0 +1,10 @@
+../Core/Src/main.c:74:6:BEEP_Init	1
+../Core/Src/main.c:83:6:BEEP_SetFreq	3
+../Core/Src/main.c:96:6:BEEP_On	1
+../Core/Src/main.c:103:6:BEEP_Off	1
+../Core/Src/main.c:109:6:Process_Command	3
+../Core/Src/main.c:129:6:Temperature_Alarm	10
+../Core/Src/main.c:185:5:main	1
+../Core/Src/main.c:275:6:SystemClock_Config	3
+../Core/Src/main.c:312:6:HAL_UART_RxCpltCallback	2
+../Core/Src/main.c:329:6:Error_Handler	1
